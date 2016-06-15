@@ -6,25 +6,29 @@ The Bicycle Theft Solution is a system that allows a user to track their bicycle
 
 _**Figure 1.1** The system on board a bicycle ( middle right )_.
 #**Features** 
+
+![](http://i.imgur.com/Pyu6TIY.png)
+
+_**Figure 1.2** Overview of the design of the system._
 ______________________________________________________________________________________________
 The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-board system using an Android phone application. 
 
 ![](http://i.imgur.com/zUTUkm1.png)
 
-_**Figure 1.2** The homepage of the phone application._
+_**Figure 1.3** The homepage of the phone application._
 ______________________________________________________________________________________________
 In **Parent Mode** the user is able to set a circle on Google Maps and if the bicycle leaves the radius of the circle the on board alarm will sound and it will enter **Stolen Mode**
 
 ![](http://i.imgur.com/LUlvv3V.jpg)
 
-_**Figure 1.3** Armed mode main page where the user can set up a circle perimieter (black) and control its size with the slider._
+_**Figure 1.4** Armed mode main page where the user can set up a circle perimieter (black) and control its size with the slider._
 ______________________________________________________________________________________________
 In **Stolen Mode** the system will send messages to the user's phone with GPS coordinate information that will be plotted on the app's Google Maps. The frequency of messages depends on the bicycle's speed as well as its distance. 
 
 
 ![](http://i.imgur.com/McjPCkv.jpg)
 
-_**Figure 1.4** Tracking during stolen mode._
+_**Figure 1.5** Tracking during stolen mode._
 ______________________________________________________________________________________________
 The system can be powered from **three different sources** : USB, Solar Power, Dynamo. It can last up to 35 hours when armed and 15 hours when in stolen mode on a full charge.
 
