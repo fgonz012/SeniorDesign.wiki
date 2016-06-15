@@ -10,7 +10,7 @@ The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-boa
 
 In **Parent Mode** the user is able to set a circle on Google Maps and if the bicycle leaves the radius of the circle the on board alarm will sound and it will enter **Stolen Mode**
 
-![](http://imgur.com/LUlvv3V)
+![](http://i.imgur.com/LUlvv3V.jpg)
 
 In **Stolen Mode** the system will send messages to the user's phone with GPS coordinate information that will be plotted on the app's Google Maps. The frequency of messages depends on the bicycle's speed as well as its distance. 
 
