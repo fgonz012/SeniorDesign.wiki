@@ -11,6 +11,8 @@ The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-boa
 
 ![](http://i.imgur.com/zUTUkm1.png)
 
+**Figure 1.2** The homepage of the phone application.
+
 In **Parent Mode** the user is able to set a circle on Google Maps and if the bicycle leaves the radius of the circle the on board alarm will sound and it will enter **Stolen Mode**
 
 ![](http://i.imgur.com/LUlvv3V.jpg)
