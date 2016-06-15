@@ -17,6 +17,8 @@ In **Parent Mode** the user is able to set a circle on Google Maps and if the bi
 
 ![](http://i.imgur.com/LUlvv3V.jpg)
 
+**Figure 1.3** Armed mode main page where the user can set up a circle perimieter (black) and control its size with the slider.
+
 In **Stolen Mode** the system will send messages to the user's phone with GPS coordinate information that will be plotted on the app's Google Maps. The frequency of messages depends on the bicycle's speed as well as its distance. 
 
 
