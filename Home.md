@@ -6,7 +6,7 @@ The Bicycle Theft Solution is a system that allows a user to track their bicycle
 
 The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-board system using an Android phone application. 
 
-![](blob:https%3A//mail.google.com/76d0a468-dc4d-4050-b4a8-df8c80eaee4a)
+![](http://i.imgur.com/Vkb9ZvT.png)
 
 In **Parent Mode** the user is able to set a circle on Google Maps and if the bicycle leaves the radius of the circle the on board alarm will sound and it will enter **Stolen Mode**
 
