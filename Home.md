@@ -5,12 +5,12 @@ The Bicycle Theft Solution is a system that allows a user to track their bicycle
 ![](http://i.imgur.com/Gff7hvv.png)
 
 _**Figure 1.1** The system on board a bicycle ( middle right )_.
-#**Features** 
+
 
 ![](http://i.imgur.com/Pyu6TIY.png)
 
 _**Figure 1.2** Overview of the design of the system._
-
+#**Features** 
 ______________________________________________________________________________________________
 The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-board system using an Android phone application. 
 
