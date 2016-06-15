@@ -12,7 +12,7 @@ _**Figure 1.1** The system on board a bicycle ( middle right )_.
 _**Figure 1.2** Overview of the design of the system._
 #**Features** 
 ______________________________________________________________________________________________
-The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-board system using an Android phone application. 
+The **Easy-to-Use GUI Phone App** allows the user to communicate with the on-board system using an Android phone application. The user is able to arm/disarm the system and track its movement.
 
 ![](http://i.imgur.com/zUTUkm1.png)
 
