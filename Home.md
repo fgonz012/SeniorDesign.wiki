@@ -26,5 +26,7 @@ In **Stolen Mode** the system will send messages to the user's phone with GPS co
 
 _**Figure 1.4** Tracking during stolen mode._
 
-The system can be powered from **three different sources** : USB, Solar Power, Dynamo. It can last up to 35 hours when armed and 15 hours when in stolen mode.
+The system can be powered from **three different sources** : USB, Solar Power, Dynamo. It can last up to 35 hours when armed and 15 hours when in stolen mode on a full charge.
+
+
 
