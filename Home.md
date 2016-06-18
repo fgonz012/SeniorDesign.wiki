@@ -38,7 +38,7 @@ ________________________________________________________________________________
 #**Other Features** 
 The system can be powered from **three different sources** : USB, Solar Power, Dynamo. It can last up to 35 hours when armed and 15 hours when in stolen mode on a full charge.
 
-Because communication is done via text messages, which costs money. The system employs a **smart algorithm** while in stolen mode that sends text messages only while the bike is moving and the rate is dependent on the speed of the bike, how long it has been stolen for, and the distance from where it was stolen from. This is so that it sends the information necessary to retrieve the bike while saving as many texts messages as possible.
+Because communication is done via text messages, which costs money. The system employs a **smart algorithm** while in stolen mode that sends text messages only while the bike is moving. The rate of text messages  is dependent on the speed of the bike, how long it has been stolen for, and the distance from where it was stolen from. This is so that it sends the information necessary to retrieve the bike while saving as many texts messages as possible.
 
 
 
